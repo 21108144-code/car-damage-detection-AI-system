@@ -1,0 +1,6 @@
+path: C:\Car Damage Detection AI System\data
+train: train/images
+val: val/images
+
+nc: 8
+names: ["damaged door", "damaged window", "damaged headlight", "damaged mirror", "dent", "damaged hood", "damaged bumper", "damaged wind shield"]

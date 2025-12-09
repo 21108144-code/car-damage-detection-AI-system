@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Model Weights (too large for GitHub)
+*.pt
+*.pth
+*.onnx
+*.pb
+*.safetensors
+
+# Training Outputs
+runs/
+output/
+temp_*/
+*.weights
+
+# Data (usually too large)
+data/train/images/
+data/val/images/
+# Keep labels and yaml
+!data/train/labels/
+!data/val/labels/
+!data/*.yaml
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Gradio temp files
+temp_gradio/
+flagged/
+
+# Docker
+*.tar
+*.tar.gz
