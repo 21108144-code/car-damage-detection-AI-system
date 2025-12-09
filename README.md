@@ -46,8 +46,8 @@ car_damage_detection/
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/suryaremanan/Damaged-Car-parts-prediction-using-YOLOv8.git
-    cd Damaged-Car-parts-prediction-using-YOLOv8
+    git clone https://github.com/21108144-code/car-damage-detection-AI-system.git
+    cd car-damage-detection-AI-system
     ```
 
 2.  **Create virtual environment**:
